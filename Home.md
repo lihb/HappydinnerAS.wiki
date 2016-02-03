@@ -1,6 +1,6 @@
-Welcome to the HappydinnerAS wiki!
+## Welcome to the HappydinnerAS wiki!
 
-## 记录下用到的一些技术和知识点
+### 记录下用到的一些技术和知识点
 
 1. 集成微信支付
 
